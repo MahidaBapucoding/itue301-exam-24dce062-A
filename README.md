@@ -90,10 +90,10 @@ Measured with the local Vite build. A static-import baseline was built, then res
 
 | Build | Main JS | AgentPanel chunk |
 |---|---:|---:|
-| Static import baseline | 276.08 kB (87.11 kB gzip) | Not split |
-| React.lazy | 274.81 kB (87.09 kB gzip) | 2.67 kB (1.22 kB gzip) |
+| Static import baseline | 275.64 kB (87.07 kB gzip) | Not split |
+| React.lazy | 274.45 kB (87.08 kB gzip) | 2.59 kB (1.22 kB gzip) |
 
-The main bundle is 1.27 kB smaller in this measured build, with nearly identical gzip size, and AgentPanel is emitted separately. In Chrome DevTools > Network, enable Slow 3G, clear the log and open a non-agent route; confirm the AgentPanel chunk is absent. Then open `/agent` as an agent and confirm the chunk request.
+The main bundle is 1.19 kB smaller in this measured build, with nearly identical gzip size, and AgentPanel is emitted separately. In Chrome DevTools > Network, enable Slow 3G, clear the log and open a non-agent route; confirm the AgentPanel chunk is absent. Then open `/agent` as an agent and confirm the chunk request.
 
 ## Hub cache timing
 GET `/api/v1/hubs` uses node-cache for 60 seconds with key `hubs:all`. HIT returns the cached result; MISS queries MongoDB. An agent hub update deletes the key, so the next request is MISS and the following request is HIT.
@@ -117,5 +117,3 @@ The local PDF report is intentionally excluded from Git. Its eight screenshot ar
 
 ## GitHub
 https://github.com/MahidaBapucoding/itue301-exam-24dce062-A
-
-
