@@ -91,3 +91,5 @@ PDF report: `24DCE062_SetA_Report.pdf` (pending generation from genuine screensh
 ## GitHub
 Repository: https://github.com/MahidaBapucoding/itue301-exam-24dce062-A
 
+
+The generated PDF report is included at the repository root. Its eight screenshot panels are explicit manual-capture placeholders; replace each with genuine evidence before submission.
